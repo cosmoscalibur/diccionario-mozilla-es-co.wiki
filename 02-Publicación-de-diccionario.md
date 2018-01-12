@@ -1,1 +1,0 @@
-Pasos de como actualizar el diccionario.
